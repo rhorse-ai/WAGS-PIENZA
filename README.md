@@ -32,7 +32,7 @@ My focus is on building secure applications on Ethereum, experimenting with mult
 - GitHub: [@WAGS-PIENZA](https://github.com/WAGS-PIENZA)
 ________________________________________________________________________________________________________________________
 
-# Safe Multi-Signature Wallet — Exam Submission (PROJETO FINAL MÓDULO 1)
+# Safe Multi-Signature Wallet — Exam Submission 
 
 This repository documents the deployment and operation of a **Safe (multi-sig) wallet** as required by the first exam.
 
